@@ -1,6 +1,6 @@
 #Description
 
-CSS file removes all unnecessary junk from blogger so that you can use it as a professional-looking landing page for your startup. Optimized for one page post.
+CSS file removes all unnecessary junk from blogger so that you can temporarily use it as a professional-looking landing page for your startup while preparing to launch something a bit more professional. Optimized for one page post.
 
 Tested and working as of 2016-06-13. Designed for use with the "Travel" theme (though perhaps it could work with others). [Use it in conjunction with your own custom URL](https://support.google.com/blogger/answer/55374?hl=en) to get an almost-free sweet-looking landing page that no one will be able to tell is just a Blogger blog.
 
