@@ -4,7 +4,7 @@ CSS file removes all unnecessary junk from blogger so that you can use it as a p
 
 Tested and working as of 2016-06-13. Designed for use with the "Travel" theme (though perhaps it could work with others). [Use it in conjunction with your own custom URL](https://support.google.com/blogger/answer/55374?hl=en) to get an almost-free sweet-looking landing page that no one will be able to tell is just a Blogger blog.
 
-This may break and require updating in the future. Also, it may be against Blogger's terms of service so **use at your own risk**.
+This may break and require updating in the future. Also, it may be against Blogger's terms of service, so **use at your own risk**.
 
 ##Preview
 ###Before: 
