@@ -16,3 +16,5 @@ This may break and require updating in the future. Also, it may be against Blogg
 The Blogger nav bar can't really be removed with CSS alone, so the code blocks it with a black box.
 
 It also removes the comments box if you were to get a direct link to the post. In addition, it will disable the header of the main post from acting as a link / anchor text.
+
+Finally, make sure you disable mobile templates from Blogger's templates tab, to ensure that the landing page doesn't use a different template on mobile devices.
